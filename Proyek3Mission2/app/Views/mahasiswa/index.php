@@ -116,9 +116,9 @@
                     <td><?= $mhs['jurusan'] ?></td>
                     <td>
                         <div class="actions">
-                            <a href="/mahasiswa/detail/<?= $mhs['id'] ?>" class="btn btn-info">Detail</a>
-                            <a href="/mahasiswa/edit/<?= $mhs['id'] ?>" class="btn btn-warning">Edit</a>
-                            <a href="/mahasiswa/delete/<?= $mhs['id'] ?>" class="btn btn-danger" 
+                            <a href="<?= base_url('mahasiswa/detail/' . $mhs['id']) ?>" class="btn btn-info">Detail</a>
+                            <a href="<?= base_url('mahasiswa/edit/' . $mhs['id']) ?>" class="btn btn-warning">Edit</a>
+                            <a href="<?= base_url('mahasiswa/delete/' . $mhs['id']) ?>" class="btn btn-danger" 
                                onclick="return confirm('Yakin ingin menghapus?')">Hapus</a>
                         </div>
                     </td>

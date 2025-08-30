@@ -139,9 +139,9 @@
             </div>
             
             <div class="btn-group">
-                <button type="submit" class="btn btn-primary">Simpan</button>
-                <a href="/mahasiswa" class="btn btn-secondary" style="text-align: center; text-decoration: none;">Batal</a>
-            </div>
+        <button type="submit" class="btn btn-primary">Update</button>
+        <a href="<?= base_url('mahasiswa') ?>" class="btn btn-secondary">Batal</a>
+    </div>
         </form>
     </div>
 </body>
